@@ -115,7 +115,7 @@ flowchart LR
 ### 1. Clone the repository
 
 ```powershell
-git clone https://github.com/odejeprince-cpu/syntrix.ai.git
+git clone https://github.com/prince-dev147/syntrix.ai.git
 ```
 
 ```powershell
@@ -297,4 +297,4 @@ Syntrix is designed to run on ordinary hardware, so speed depends on your CPU.
 
 ## Author
 
-Built by **Prince** ([@odejeprince-cpu](https://github.com/odejeprince-cpu)).
+Built by **Prince** ([@prince-dev147](https://github.com/prince-dev147)).
