@@ -159,7 +159,7 @@ ollama pull qwen2.5:7b
 This reads `data/amck.json` and builds the ChromaDB index used by AutoMobile mode. Run it from the project root.
 
 ```powershell
-python rag\build_index.py
+python rag/build_index.py
 ```
 
 ### 6. Start the server
@@ -291,7 +291,7 @@ Syntrix is designed to run on ordinary hardware, so speed depends on your CPU.
 
 **Not sure which version of the server is running.** Check the startup messages in the terminal. `main.py` prints a build line when it loads.
 
-**AutoMobile mode does not know about new Q&A pairs.** After editing `data/amck.json`, stop the server, run `python rag\build_index.py`, and start the server again.
+**AutoMobile mode does not know about new Q&A pairs.** After editing `data/amck.json`, stop the server, run `python rag/build_index.py`, and start the server again.
 
 ---
 
